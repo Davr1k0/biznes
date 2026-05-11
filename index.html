@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biznes Maktab - Free Business Course</title>
+    <meta
+      name="description"
+      content="A free business learning website with video lessons, step-by-step progress, smooth animations, and a working application form."
+    />
+    <link rel="preload" href="assets/business-workshop-hero.png" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" data-scroll-progress></div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Biznes Maktab">
+        <span class="brand-mark">BM</span>
+        <span class="brand-name">Biznes Maktab</span>
+      </a>
+
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" data-menu-button>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" data-nav aria-label="Main navigation">
+        <a href="#programs">Programs</a>
+        <a href="#videos">Videos</a>
+        <a href="#process">Steps</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#apply">Apply</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/business-workshop-hero.png" alt="" />
+        </div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="container hero-grid">
+          <div class="hero-content" data-reveal>
+            <p class="eyebrow">Practical business learning</p>
+            <h1 id="hero-title">Biznes Maktab</h1>
+            <p class="hero-lead">
+              A free online business school for people who want to start from zero,
+              understand sales, marketing, and finance, and move through one clear
+              learning path.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#videos">Start for free</a>
+              <a class="button secondary" href="#programs">Explore programs</a>
+            </div>
+          </div>
+
+          <aside class="hero-panel" aria-label="Learning route" data-reveal>
+            <div class="panel-header">
+              <span>Your route</span>
+              <strong data-course-count>0 / 6</strong>
+            </div>
+            <div class="mini-progress" aria-hidden="true">
+              <span data-course-progress-fill></span>
+            </div>
+            <ol class="panel-steps">
+              <li>
+                <span>01</span>
+                <div>
+                  <strong data-panel-step-title="0">Watch the first lesson</strong>
+                  <small data-panel-step-text="0">start, niche, plan</small>
+                </div>
+              </li>
+              <li>
+                <span>02</span>
+                <div>
+                  <strong data-panel-step-title="1">Complete the task</strong>
+                  <small data-panel-step-text="1">offer, clients, numbers</small>
+                </div>
+              </li>
+              <li>
+                <span>03</span>
+                <div>
+                  <strong data-panel-step-title="2">Build your plan</strong>
+                  <small data-panel-step-text="2">final launch route</small>
+                </div>
+              </li>
+            </ol>
+            <button class="panel-action" type="button" data-panel-action>Start the first lesson</button>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section trust-section" aria-label="Course numbers">
+        <div class="container trust-grid">
+          <div class="trust-item" data-reveal>
+            <strong data-counter data-target="8">0</strong>
+            <span>weeks of learning</span>
+          </div>
+          <div class="trust-item" data-reveal>
+            <strong data-counter data-target="24">0</strong>
+            <span>practical cases</span>
+          </div>
+          <div class="trust-item" data-reveal>
+            <strong data-counter data-target="4">0</strong>
+            <span>core blocks</span>
+          </div>
+          <div class="trust-item" data-reveal>
+            <strong data-counter data-target="90">0</strong>
+            <span>day growth plan</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-section">
+        <div class="container intro-grid">
+          <div data-reveal>
+            <p class="section-kicker">Why it works</p>
+            <h2>The site feels calm, premium, and explains the value immediately</h2>
+          </div>
+          <div class="intro-copy" data-reveal>
+            <p>
+              The page includes everything a free business school needs: a strong
+              first screen, video lessons, learning steps, FAQ, and an application form.
+            </p>
+            <p>
+              The experience is active but not noisy: blocks appear smoothly, buttons
+              react softly, lessons unlock step by step, and the form checks required fields.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section programs-section" id="programs" aria-labelledby="programs-title">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="section-kicker">Programs</p>
+            <h2 id="programs-title">Three directions for different business stages</h2>
+          </div>
+
+          <div class="program-grid">
+            <article class="program-card featured" data-reveal>
+              <span class="card-label">For beginners</span>
+              <h3>Business launch</h3>
+              <p>Validate your idea, shape your offer, find first clients, and understand simple economics.</p>
+              <ul>
+                <li>Niche analysis</li>
+                <li>First offer</li>
+                <li>Launch plan</li>
+              </ul>
+            </article>
+
+            <article class="program-card" data-reveal>
+              <span class="card-label">For growth</span>
+              <h3>Sales and marketing</h3>
+              <p>Funnels, scripts, leads, CRM discipline, and clear sales metrics.</p>
+              <ul>
+                <li>Customer journey</li>
+                <li>Sales scripts</li>
+                <li>Quarter plan</li>
+              </ul>
+            </article>
+
+            <article class="program-card" data-reveal>
+              <span class="card-label">For control</span>
+              <h3>Finance and team</h3>
+              <p>Money, margin, roles, KPI, and a simple management system.</p>
+              <ul>
+                <li>Cash flow</li>
+                <li>P&L</li>
+                <li>Growth plan</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section videos-section" id="videos" aria-labelledby="videos-title">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="section-kicker">YouTube lessons</p>
+            <h2 id="videos-title">Free videos from the very beginning to a final plan</h2>
+            <p>
+              Lessons go in order: idea, niche, plan, marketing, sales, finance, and
+              the final launch route.
+            </p>
+          </div>
+
+          <div class="video-grid">
+            <article class="video-card" data-reveal data-lesson="1" data-youtube-url="https://www.youtube.com/watch?v=79ffGmIYapA">
+              <div class="video-frame">
+                <iframe id="lesson-player-1" src="https://www.youtube-nocookie.com/embed/79ffGmIYapA?rel=0&playsinline=1" title="Business from zero" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <div class="lesson-lock" aria-hidden="true">
+                  <strong>Lesson locked</strong>
+                  <span>Open the previous lesson first</span>
+                </div>
+              </div>
+              <span class="card-label">Step 1</span>
+              <h3>How to start a business</h3>
+              <p>Understand the starting logic, avoid getting stuck, and move into action.</p>
+              <button class="lesson-open" type="button" data-open-lesson>Open lesson</button>
+              <a class="video-link" href="#apply" data-choose-stage="How to start">Choose step</a>
+            </article>
+
+            <article class="video-card" data-reveal data-lesson="2" data-youtube-url="https://www.youtube.com/watch?v=AA7-u1JASeA">
+              <div class="video-frame">
+                <iframe id="lesson-player-2" src="https://www.youtube-nocookie.com/embed/AA7-u1JASeA?rel=0&playsinline=1" title="Choosing a niche" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <div class="lesson-lock" aria-hidden="true">
+                  <strong>Lesson locked</strong>
+                  <span>Open the previous lesson first</span>
+                </div>
+              </div>
+              <span class="card-label">Step 2</span>
+              <h3>Niche and first mistakes</h3>
+              <p>Choose a direction, check demand, and avoid wasting energy on a weak idea.</p>
+              <button class="lesson-open" type="button" data-open-lesson>Open lesson</button>
+              <a class="video-link" href="#apply" data-choose-stage="Niche and idea">Choose step</a>
+            </article>
+
+            <article class="video-card" data-reveal data-lesson="3" data-youtube-url="https://www.youtube.com/watch?v=0cVOCjw8hTo">
+              <div class="video-frame">
+                <iframe id="lesson-player-3" src="https://www.youtube-nocookie.com/embed/0cVOCjw8hTo?rel=0&playsinline=1" title="Business plan" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <div class="lesson-lock" aria-hidden="true">
+                  <strong>Lesson locked</strong>
+                  <span>Open the previous lesson first</span>
+                </div>
+              </div>
+              <span class="card-label">Step 3</span>
+              <h3>Business plan</h3>
+              <p>Create a simple action plan with costs, goals, and a clear project picture.</p>
+              <button class="lesson-open" type="button" data-open-lesson>Open lesson</button>
+              <a class="video-link" href="#apply" data-choose-stage="Business plan">Choose step</a>
+            </article>
+
+            <article class="video-card" data-reveal data-lesson="4" data-youtube-url="https://www.youtube.com/watch?v=2HENa6iieJg">
+              <div class="video-frame">
+                <iframe id="lesson-player-4" src="https://www.youtube-nocookie.com/embed/2HENa6iieJg?rel=0&playsinline=1" title="Small business marketing" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <div class="lesson-lock" aria-hidden="true">
+                  <strong>Lesson locked</strong>
+                  <span>Open the previous lesson first</span>
+                </div>
+              </div>
+              <span class="card-label">Step 4</span>
+              <h3>Marketing</h3>
+              <p>Understand where to find customers and how to promote without a large budget.</p>
+              <button class="lesson-open" type="button" data-open-lesson>Open lesson</button>
+              <a class="video-link" href="#apply" data-choose-stage="Marketing">Choose step</a>
+            </article>
+
+            <article class="video-card" data-reveal data-lesson="5" data-youtube-url="https://www.youtube.com/watch?v=VnRZ2z2uIBQ">
+              <div class="video-frame">
+                <iframe id="lesson-player-5" src="https://www.youtube-nocookie.com/embed/VnRZ2z2uIBQ?rel=0&playsinline=1" title="Sales funnel" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <div class="lesson-lock" aria-hidden="true">
+                  <strong>Lesson locked</strong>
+                  <span>Open the previous lesson first</span>
+                </div>
+              </div>
+              <span class="card-label">Step 5</span>
+              <h3>Sales</h3>
+              <p>Build the customer path from first interest to application and follow-up.</p>
+              <button class="lesson-open" type="button" data-open-lesson>Open lesson</button>
+              <a class="video-link" href="#apply" data-choose-stage="Sales">Choose step</a>
+            </article>
+
+            <article class="video-card" data-reveal data-lesson="6" data-youtube-url="https://www.youtube.com/watch?v=ORhFkbMDw9Y">
+              <div class="video-frame">
+                <iframe id="lesson-player-6" src="https://www.youtube-nocookie.com/embed/ORhFkbMDw9Y?rel=0&playsinline=1" title="Financial literacy" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <div class="lesson-lock" aria-hidden="true">
+                  <strong>Lesson locked</strong>
+                  <span>Open the previous lesson first</span>
+                </div>
+              </div>
+              <span class="card-label">Step 6</span>
+              <h3>Finance</h3>
+              <p>Understand money, expenses, reserves, and basic financial discipline.</p>
+              <button class="lesson-open" type="button" data-open-lesson>Open lesson</button>
+              <a class="video-link" href="#apply" data-choose-stage="Finance">Choose step</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process-section" id="process" aria-labelledby="process-title">
+        <div class="container process-layout">
+          <div class="section-heading sticky-heading" data-reveal>
+            <p class="section-kicker">Steps</p>
+            <h2 id="process-title">The full path, step by step</h2>
+            <p>
+              You can study every stage in order or switch between blocks if you
+              already have experience.
+            </p>
+            <div class="tab-list" role="tablist" aria-label="Learning directions">
+              <button class="tab-button active" type="button" role="tab" aria-selected="true" data-track="start">Start</button>
+              <button class="tab-button" type="button" role="tab" aria-selected="false" data-track="sales">Sales</button>
+              <button class="tab-button" type="button" role="tab" aria-selected="false" data-track="finance">Finance</button>
+            </div>
+          </div>
+
+          <div class="timeline" data-timeline aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section format-section" aria-labelledby="format-title">
+        <div class="container format-grid">
+          <div data-reveal>
+            <p class="section-kicker">Format</p>
+            <h2 id="format-title">Choose your weekly pace</h2>
+            <p>
+              The slider suggests a study rhythm. It is a small detail, but it makes
+              the site feel alive and useful.
+            </p>
+          </div>
+
+          <div class="calculator" data-reveal>
+            <label for="hoursRange">Hours per week</label>
+            <div class="range-row">
+              <input id="hoursRange" type="range" min="3" max="12" value="6" data-hours-range />
+              <output for="hoursRange" data-hours-output>6</output>
+            </div>
+            <div class="recommendation" data-recommendation>
+              Optimal: 2 lessons, homework, and a short review.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section proof-section" aria-label="Proof">
+        <div class="container proof-grid">
+          <figure class="quote-card" data-reveal>
+            <blockquote>
+              The site instantly feels like a serious school: clean, confident, focused,
+              and easy to follow from the first screen to the application.
+            </blockquote>
+            <figcaption>First impression review</figcaption>
+          </figure>
+          <figure class="quote-card dark" data-reveal>
+            <blockquote>
+              The key actions work: menu, YouTube lessons, locked progress, tabs, slider,
+              form validation, and smooth scroll animations.
+            </blockquote>
+            <figcaption>Functionality check</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="container faq-layout">
+          <div data-reveal>
+            <p class="section-kicker">FAQ</p>
+            <h2 id="faq-title">Common questions</h2>
+          </div>
+          <div class="faq-list" data-reveal>
+            <details open>
+              <summary>Can I use this website right away?</summary>
+              <p>Yes. It is a static website with HTML, CSS, JavaScript, a local image, and YouTube embeds.</p>
+            </details>
+            <details>
+              <summary>Is the course completely free?</summary>
+              <p>Yes. The site contains a free learning route with videos and step-by-step progress.</p>
+            </details>
+            <details>
+              <summary>Does it work on mobile?</summary>
+              <p>Yes. It includes a mobile menu, responsive grids, and text sizes that fit smaller screens.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section apply-section" id="apply" aria-labelledby="apply-title">
+        <div class="container apply-layout">
+          <div data-reveal>
+            <p class="section-kicker">Application</p>
+            <h2 id="apply-title">Apply for business learning</h2>
+            <p>
+              The form checks required fields on the page. After submission, the
+              selected stage is saved with the application.
+            </p>
+          </div>
+
+          <form class="apply-form" data-apply-form data-reveal novalidate>
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" autocomplete="name" required />
+            </label>
+            <label>
+              Phone
+              <input type="tel" name="phone" placeholder="+998 90 000 00 00" autocomplete="tel" required />
+            </label>
+            <label>
+              Learning stage
+              <select name="stage" data-stage-select required>
+                <option value="">Choose a stage</option>
+                <option>How to start</option>
+                <option>Niche and idea</option>
+                <option>Business plan</option>
+                <option>Marketing</option>
+                <option>Sales</option>
+                <option>Finance</option>
+              </select>
+            </label>
+            <label>
+              Learning goal
+              <select name="goal" required>
+                <option value="">Choose a goal</option>
+                <option>Start a business</option>
+                <option>Increase sales</option>
+                <option>Understand finance</option>
+                <option>Train a team</option>
+              </select>
+            </label>
+            <button class="button primary form-button" type="submit">Submit application</button>
+            <p class="form-note" data-form-note>We will respond within one business day.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <button class="back-top" type="button" aria-label="Back to top" data-back-top>↑</button>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Biznes Maktab</span>
+        <a href="tel:+998900000000">+998 90 000 00 00</a>
+        <a href="mailto:hello@biznesmaktab.uz">hello@biznesmaktab.uz</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
